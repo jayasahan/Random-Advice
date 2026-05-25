@@ -25,17 +25,17 @@ generateBtn.addEventListener(
       (response) => {
 
         if (
-          chrome.runtime.lastError
+          chrome.runtime.lastError || !response || !response.advice
         ) {
 
           advice.textContent =
-            "Something went wrong.";
+            "Something went wrong. Please try again.";
 
           return;
         }
 
         advice.textContent =
-          response.advice;
+          `"${response.advice}"`;
       }
     );
   }

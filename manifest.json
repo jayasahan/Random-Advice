@@ -9,8 +9,6 @@
     "default_icon": "icons/icon-dice.png"
   },
 
-  "permissions": ["activeTab"],
-
   "host_permissions": [
     "https://api.adviceslip.com/*"
   ],
